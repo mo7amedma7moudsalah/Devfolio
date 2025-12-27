@@ -1,0 +1,325 @@
+
+*{
+    scroll-padding-top: 83.22px;
+}
+
+
+/*------------- NAVBAR----------- */
+
+ nav .navbar-nav .nav-link.active{
+    color: hsl(253, 100%, 47%);
+}
+
+ nav .nav-link{
+    color: white;
+    transition: 0.3s all;
+}
+
+ nav .nav-link:hover{
+    color: hsl(253, 100%, 47%);
+}
+
+
+
+a {
+  transition: all 2s;
+  color: aliceblue;
+}
+
+nav ul li:hover a {
+  text-decoration-line: underline;
+}
+
+nav .nav-link {
+  color: white;
+}
+
+/*-------------------- Home-Section---------------- */
+.home-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url(../img/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+ .home-section  p::after {
+  content: " |";
+  animation: typing alternate-reverse infinite 10s;
+}
+
+@keyframes typing {
+  0% {
+    content: " Designer|";
+  }
+  3.3% {
+    content: "Designe|";
+  }
+  6.6% {
+    content: "Design|";
+  }
+  9.9% {
+    content: "Desig|";
+  }
+  13.2% {
+    content: "Desi|";
+  }
+  16.5% {
+    content: "Des|";
+  }
+  19.8% {
+    content: "De|";
+  }
+  23.1% {
+    content: "D|";
+  }
+  26.4% {
+    content: "|";
+  }
+
+  29.7% {
+    content: "D|";
+  }
+  33.0% {
+    content: "De|";
+  }
+  36.3% {
+    content: "Dev|";
+  }
+  39.6% {
+    content: "Deve|";
+  }
+  42.9% {
+    content: "Devel|";
+  }
+  46.2% {
+    content: "Develo|";
+  }
+  49.5% {
+    content: "Develop|";
+  }
+  52.8% {
+    content: "Develope|";
+  }
+  56.1% {
+    content: "Developer|";
+  }
+
+  59.4% {
+    content: "Develope|";
+  }
+  62.7% {
+    content: "Develop|";
+  }
+  66.0% {
+    content: "Develo|";
+  }
+  69.3% {
+    content: "Devel|";
+  }
+  72.6% {
+    content: "Deve|";
+  }
+  75.9% {
+    content: "Dev|";
+  }
+  79.2% {
+    content: "De|";
+  }
+  82.5% {
+    content: "D|";
+  }
+  85.8% {
+    content: "|";
+  }
+
+  89.1% {
+    content: "M|";
+  }
+  90.0% {
+    content: "Mo|";
+  }
+  91.0% {
+    content: "Moh|";
+  }
+  92.0% {
+    content: "Moha|";
+  }
+  93.0% {
+    content: "Moham|";
+  }
+  94.0% {
+    content: "Moham |";
+  }
+  95.0% {
+    content: "Mohamed S|";
+  }
+  95.7% {
+    content: "Mohamed Sa|";
+  }
+  96.4% {
+    content: "Mohamed Sal|";
+  }
+  97.1% {
+    content: "Mohamed Salah";
+  }
+  97.8% {
+    content: "Mohamed Salah|";
+  }
+  98.5% {
+    content: "Mohamed Salah|";
+  }
+  99.2% {
+    content: "Mohamed Salah|";
+  }
+  100% {
+    content: "|";
+  }
+}
+
+
+/*----------------------- Service-Section----------- */
+
+.secrvice-section{
+  background-color: #F5F5F5;
+}
+
+
+
+.secrvice-section .container .row i{
+  font-size: 60px;
+  border: 10px solid #0078FF;
+  transition: all 1s;
+ 
+}
+
+
+.secrvice-section .container .row i:hover{
+  color: white;
+  background-color: #0078FF;
+  box-shadow: 10px 10px rgba(0, 120, 255, 0.5);
+
+}
+
+/*-----------------------Section----------- */
+
+.section{
+width: 100%;
+height: 60vh;
+background-image: 
+  linear-gradient(rgba(19, 104, 200,0.7), rgba(19, 104, 200,0.7)), 
+  url(../img/counters-bg.jpg);
+background-size:cover;
+background-position: center;
+}
+
+.section .container .row i{
+  font-size: 60px;
+}
+
+
+
+
+/*-----------------------Work-Section----------- */
+
+.work-section{
+  background-color: #F5F5F5;
+}
+.work-section .container .row i{
+  font-size: 30px;
+}
+
+.work-section .card img {
+  transition: transform 0.5s ease; /* يخلي الصورة تكبر بنعومة */
+}
+
+.work-section .card:hover img {
+  transform: scale(1.2); /* تكبير بسيط للصورة عند الهوفر */
+}
+
+
+
+/*-----------------------------testimonial-section--------------------------------  */
+
+
+
+ .testimonial-section{
+  width: 100%;
+height: 90vh;
+background-image: 
+  linear-gradient(rgba(19, 104, 200,0.7), rgba(19, 104, 200,0.7)), 
+  url(../img/overlay-bg.jpg);
+background-size:cover;
+background-position: center;
+ }
+
+
+.carousel-indicators [data-bs-target] {
+  margin-bottom:-13px ;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+ 
+
+
+/*------------------------------ Blog-Section------------- */
+
+
+.blog-section{
+  background-color: #F5F5F5;
+}
+
+
+/*-------------------- contact-section----------------- */
+
+.contact-section{
+    width: 100%;
+height: 120vh;
+background-image: 
+  linear-gradient(rgba(19, 104, 200,0.9), rgba(19, 104, 200,0.9)), 
+  url(../img/overlay-bg.jpg);
+background-size:cover;
+background-position: center;
+}
+
+
+.contact-section .social-icon {
+  transition: all 0.3s ease; /* حركة ناعمة لما تعمل hover */
+  cursor: pointer;
+}
+
+.contact-section .social-icon:hover {
+  background-color: #0d6efd; /* لون البوتستراب الأزرق */
+  color: #fff; /* الأيقونة تبقى بيضاء */
+
+}
+
+
+/*-------------------- footer----------------- */
+
+ section.footer{
+   width: 100%;
+ padding: 30px;
+background-color:#1965C0;
+ } 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .section {
+    min-height: 100vh;
+  }
+}
